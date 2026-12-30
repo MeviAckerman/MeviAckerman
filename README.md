@@ -15,10 +15,10 @@ What happens if you give a flock of birds an empty world, individual personaliti
 
 The flock talks things over, disagrees, votes and gets to work. The simulation keeps running even when nobody is watching. There's no fixed timeline for discoveries and no predetermined ending.
 
-**Private playtest** · 61 birds across two districts on 30 December 2026<br>
-[Where we are today](#where-we-are-today) · [Read the build log](https://github.com/MeviAckerman/MeviAckerman/blob/main/BUILDLOG.md) · [Follow on X](https://x.com/Mevi_Ackerman)
+**Private playtest** · 61 birds and counting<br>
+[Chat demo](#be-part-of-their-world) · [Progress](#where-we-are-today) · [Plans](#future-plans) · [Build log](https://github.com/MeviAckerman/MeviAckerman/blob/main/BUILDLOG.md) · [X ↗](https://x.com/Mevi_Ackerman)
 
-<sub>The wide illustrations tell the story of the project. The GIFs show the browser prototype. I replayed the election and workshop test from the town archive and added captions for the small screen.</sub>
+<sub>The illustrations show how I imagine the world. Open the “Watch” sections to see the browser prototype in action. The election and workshop replays come from the town archive, with captions for small screens.</sub>
 
 ## Every Bird Is Someone
 
@@ -162,9 +162,9 @@ The goal is **1,000 individual birds** in one shared world, with room for neighb
 
 ## Where We Are Today
 
-**🟢 Working in the browser prototype**
+**🟢 Working in the browser prototype** · 30 December 2026
 
-- 61 individual birds with original models, animations, personalities and memories
+- Two districts full of birds with their own models, animations, personalities and memories
 - BAWK 2B conversations, daily elections and collective decisions
 - Resource gathering, deliveries, construction and seasonal changes
 - Research teams, material experiments and isolated trials of AI-generated mechanics
@@ -172,11 +172,21 @@ The goal is **1,000 individual birds** in one shared world, with room for neighb
 
 **🟡 In development**
 
-The move to **Godot 4** is underway. The first web build loads the same town and flock. I'm working on animation, physics, loading times and performance as the population grows. More complex production chains, deeper relationships and more independent research are also on the roadmap.
+The move to **Godot 4** is underway. The first web build loads the same town and flock. I'm working on animation, physics, loading times and performance as the population grows.
+
+## Future Plans
+
+**[BAWK 4B](https://noshi.cc/bawk/#bawk-4b) by Noshi Labs**
+
+When Noshi Labs releases 4B, I'll test it against BAWK 2B in a copy of the town. I plan to switch if the birds handle follow-up questions better, stay in character and still reply quickly when the town gets busy.
+
+My first test will be asking Sun Rider *why* he voted for himself. Can he explain his choice in his own words and still remember who won?
+
+Noshi Labs is building 4B to understand [both text and images](https://noshi.cc/hatch/#model). Could Snow Ninja spot a missing part in a picture of the broken food dispenser? I'd love to find out.
 
 **🔵 Long-term vision**
 
-A self-organizing economy, trade between settlements, new professions, local traditions and technologies that emerge from what the birds learn over years of living together.
+I want the birds to form closer friendships, pursue their own research and develop an economy where settlements trade with each other. A new mill could supply a bakery. A baker could teach an apprentice. A recipe passed from bird to bird could become a local tradition.
 
 [Read the development notes →](https://github.com/MeviAckerman/MeviAckerman/blob/main/BUILDLOG.md)
 
