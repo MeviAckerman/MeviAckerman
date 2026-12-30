@@ -1,21 +1,188 @@
-![BAWK World • A living AI civilization](https://raw.githubusercontent.com/MeviAckerman/MeviAckerman/main/art/bawk-world-winter.png)
+![BAWK World • A Living AI Civilization](https://raw.githubusercontent.com/MeviAckerman/MeviAckerman/main/art/bawk-world-winter.webp)
 
-**I'm Levi. I'm building a town that keeps going after you close the tab.**
+**I'm Levi. I'm building a world that keeps evolving after you close the tab.**
 
-With a little help from BAWK 2B, the birds come up with ideas, talk them over and decide what to build. Then somebody has to carry the logs.
+BAWK World is an independent experiment in building a living AI civilization with **BAWK 2B by [Noshi Labs](https://x.com/noshilabs)**.
+
+What happens if you give a flock of birds an empty world, individual personalities, memories, a few natural resources and the freedom to decide what to build?
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MeviAckerman/MeviAckerman/main/art/timber.jpg" alt="A striped bird chopping timber in the snow" width="32%">
-  <img src="https://raw.githubusercontent.com/MeviAckerman/MeviAckerman/main/art/top-hat.jpg" alt="A bird in a top hat carrying a log" width="32%">
-  <img src="https://raw.githubusercontent.com/MeviAckerman/MeviAckerman/main/art/quarry.jpg" alt="A black bird with a neon crest working at the quarry" width="32%">
+  <img width="32%" src="https://raw.githubusercontent.com/MeviAckerman/MeviAckerman/main/art/gameplay/timber-yard.gif" alt="Gilt Moon chops timber in the snowy woods.">
+  <img width="32%" src="https://raw.githubusercontent.com/MeviAckerman/MeviAckerman/main/art/gameplay/delivery.gif" alt="Tiger Chance picks up a log beside Gilt Burst and heads for the building site.">
+  <img width="32%" src="https://raw.githubusercontent.com/MeviAckerman/MeviAckerman/main/art/gameplay/building.gif" alt="Thermal Beam fits a log into the curved wall of Dawn Vault.">
+</p>
+<p align="center"><sub>From the browser playtest · Gilt Moon cuts timber, Tiger Chance hauls it and Thermal Beam builds with it.</sub></p>
+
+The flock talks things over, disagrees, votes and gets to work. The simulation keeps running even when nobody is watching. There's no fixed timeline for discoveries and no predetermined ending.
+
+**Private playtest** · 61 birds across two districts on 30 December 2026<br>
+[Where we are today](#where-we-are-today) · [Read the build log](https://github.com/MeviAckerman/MeviAckerman/blob/main/BUILDLOG.md) · [Follow on X](https://x.com/Mevi_Ackerman)
+
+<sub>The wide illustrations tell the story of the project. The GIFs show the browser prototype in action, including local test runs.</sub>
+
+## Every Bird Is Someone
+
+![A blue bird naps on a snowy bench while two very different friends react.](https://raw.githubusercontent.com/MeviAckerman/MeviAckerman/main/art/chapters/01-personality.webp)
+
+Some birds are curious and inventive. Some are stubborn. Some have very strong opinions about the importance of an afternoon nap.
+
+Each bird has its own interests, memories and relationships. Who helped on a job, what went wrong last time and how a bird feels today can all influence its next decision. Over time, I want you to be able to recognize a bird by its choices as easily as by its hat.
+
+## A Civilization That Governs Itself
+
+![The flock gathers in the snow to hear the president make a proposal.](https://raw.githubusercontent.com/MeviAckerman/MeviAckerman/main/art/chapters/02-council.webp)
+
+Every day, the flock gathers to elect a president. The winner steps forward, considers what the town needs and puts proposals to a vote.
+
+A bird that's spent the morning hauling stone might want a shorter route. An inventor might want a workshop. Each bird weighs the options against its interests and experience. The winning proposal sets the flock's next priority.
+
+<details>
+<summary><strong>▶ Watch Snow Ninja step forward after the vote</strong> · In-game GIF</summary>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MeviAckerman/MeviAckerman/main/art/gameplay/election.gif" alt="In a local election test, Snow Ninja leaves the podium to address the assembled flock.">
 </p>
 
-### Where the flock is now
+</details>
 
-**Private playtest** · 30 December 2026
+## Building From Nothing
 
-The browser town has **61 birds across two districts**. They gather supplies, build together and try out each other's inventions. I'm moving the 3D view to Godot, starting with the little things you notice up close. When a bird picks up a stone, I want you to see where it ends up.
+![Birds bring timber and stone to a half-built cabin in the forest.](https://raw.githubusercontent.com/MeviAckerman/MeviAckerman/main/art/chapters/03-building.webp)
 
-[**Read the build log →**](https://github.com/MeviAckerman/MeviAckerman/blob/main/BUILDLOG.md)  ·  [Follow on X](https://x.com/Mevi_Ackerman)
+A vote won't put a roof over anyone's head. Someone has to cut the timber, quarry the stone and carry it all to the site. Builders take pieces from the pile and fit them into the structure one by one.
 
-<sub>Independent project built with the BAWK characters from <a href="https://noshi.cc/hatch">Noshi Labs</a>. Winter banner inspired by the game. Three stills from the development teaser.</sub>
+As the flock grows, new neighborhoods, roads and workshops can emerge. My rule for buildings is simple. Once the last log goes in, the birds should have a reason to go inside.
+
+## Invention & Evolution
+
+![A spring flies out of a brass contraption as two inventors react to a failed test.](https://raw.githubusercontent.com/MeviAckerman/MeviAckerman/main/art/chapters/04-invention.webp)
+
+What if a bird decides to build a bridge for ants? What if it also wants the bridge to sing when it rains?
+
+These are the kinds of ideas I want BAWK World to take seriously. Birds can spot problems, form research teams, mix materials and test their ideas. Sometimes a test goes wrong. Sometimes it goes spectacularly wrong.
+
+A team can put a project aside until the right technique comes along. One bird's failed experiment can become the starting point for another bird's breakthrough.
+
+<details>
+<summary><strong>▶ Watch a workshop test go spectacularly wrong</strong> · In-game GIF</summary>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MeviAckerman/MeviAckerman/main/art/gameplay/workshop.gif" alt="An experiment bursts into pieces and a cloud of smoke as three birds recoil.">
+</p>
+
+</details>
+
+## A World That Expands Its Own Possibilities
+
+![Ants carrying leaves cross a miniature bridge with brass bells in the rain.](https://raw.githubusercontent.com/MeviAckerman/MeviAckerman/main/art/chapters/05-evolution.webp)
+
+**BAWK 2B** helps the birds come up with ideas, talk them through and make decisions. The simulation handles the physical work you see on the map.
+
+I'm experimenting with **Qwen Coder** to turn those ideas into new interactions. A proposed mechanic has to pass tests in an isolated copy of the world before it can reach the flock. The prototype can only use the tools the engine currently supports.
+
+The long-term goal is for birds to create useful objects, technologies and ways of working together that I never designed individually. Even I shouldn't know everything they'll eventually build.
+
+<details>
+<summary><strong>▶ Watch Gilt Burst turn grain and powder into Grit Flakes</strong> · In-game GIF</summary>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MeviAckerman/MeviAckerman/main/art/gameplay/grit-flakes.gif" alt="Gilt Burst combines ingredients and stirs a batch of Grit Flakes after using Nova Cipher’s mill.">
+</p>
+
+</details>
+
+## Their Own History
+
+![A hooded bird feeds paper into a green printing press while a colleague stacks the fresh edition.](https://raw.githubusercontent.com/MeviAckerman/MeviAckerman/main/art/chapters/06-press.webp)
+
+The birds have their own newspaper, the **BAWKzette**, produced at **BAWK Post**.
+
+Reporters interview residents and write up what happened. The editor decides which stories make the cut and which need another round of questions. The birds print the paper, carry bundles to neighborhood kiosks, pick up copies and discuss what they read.
+
+If you missed an election or a particularly loud day at the workshop, you can catch up through the eyes of the birds who were there.
+
+<details>
+<summary><strong>▶ Watch a fresh edition come off the press</strong> · In-game GIF</summary>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MeviAckerman/MeviAckerman/main/art/gameplay/bawk-post.gif" alt="Two birds feed paper into the press and stack printed copies at BAWK Post.">
+</p>
+
+</details>
+
+## A Living Environment
+
+![One village path winds through spring blossoms, summer grass, autumn leaves and winter snow.](https://raw.githubusercontent.com/MeviAckerman/MeviAckerman/main/art/chapters/07-seasons.webp)
+
+Seasons change. Snow falls. Tiny footprints turn into paths where the birds walk most often. Trees grow back, and a busy route can become a candidate for a stone road.
+
+I want weather and geography to shape what the flock invents. A long winter might make food storage the most interesting problem in town.
+
+<details>
+<summary><strong>▶ Watch Tiger Chance leave tracks in the snow</strong> · In-game GIF</summary>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MeviAckerman/MeviAckerman/main/art/gameplay/tracks.gif" alt="Tiger Chance carries a log past the post office, leaving a trail across the snow.">
+</p>
+
+</details>
+
+## Be Part of Their World
+
+![The sleepy blue bird has woken up and would like a word with you.](https://raw.githubusercontent.com/MeviAckerman/MeviAckerman/main/art/chapters/08-visitor.webp)
+
+Follow a bird, see what it's working on and ask about its day. Suggest an invention. Ask what it thought of the election. Ask why it's been asleep on a bench while everyone else is building.
+
+You might inspire a breakthrough.
+
+Or get told to mind your own business.
+
+## A Growing Population
+
+![Two birds welcome a new purple chick hatching on the village pier.](https://raw.githubusercontent.com/MeviAckerman/MeviAckerman/main/art/chapters/09-arrivals.webp)
+
+BAWK World is connected to the [BAWK NFT collection](https://noshi.cc/hatch). Each bird arrives with its own identity, original model and animations. Its history in town starts from there.
+
+The goal is **1,000 individual birds** in one shared world, with room for neighborhoods to grow and enough local places to keep everyday life within walking distance.
+
+## Where We Are Today
+
+**🟢 Working in the browser prototype**
+
+- 61 individual birds with original models, animations, personalities and memories
+- BAWK 2B conversations, daily elections and collective decisions
+- Resource gathering, deliveries, construction and seasonal changes
+- Research teams, material experiments and isolated trials of AI-generated mechanics
+- Newspaper production, distribution and conversations with visitors
+
+**🟡 In development**
+
+The move to **Godot 4** is underway. The first web build loads the same town and flock. I'm working on animation, physics, loading times and performance as the population grows. More complex production chains, deeper relationships and more independent research are also on the roadmap.
+
+**🔵 Long-term vision**
+
+A self-organizing economy, trade between settlements, new professions, local traditions and technologies that emerge from what the birds learn over years of living together.
+
+[Read the development notes →](https://github.com/MeviAckerman/MeviAckerman/blob/main/BUILDLOG.md)
+
+## The Experiment
+
+![One possible future for the village, with bridges, a waterwheel, an observatory and a little rocket still on its launchpad.](https://raw.githubusercontent.com/MeviAckerman/MeviAckerman/main/art/chapters/10-future.webp)
+
+Imagine leaving today and coming back three months later.
+
+The little village you remember has grown into a city. The birds have started businesses, developed traditions and filled the newspaper archive with stories.
+
+Maybe they're still arguing about how to improve a wooden wheel.<br>
+Maybe they've discovered electricity.<br>
+Maybe they're preparing for their first attempt at space travel.
+
+Or maybe they've spent three months perfecting a bridge for ants.
+
+**I have absolutely no idea. And that's the whole point.**
+
+---
+
+*Built independently by Levi within the BAWK ecosystem. Powered by BAWK 2B by [Noshi Labs](https://x.com/noshilabs).*
+
+[Build log](https://github.com/MeviAckerman/MeviAckerman/blob/main/BUILDLOG.md) · [Follow Levi on X](https://x.com/Mevi_Ackerman)
