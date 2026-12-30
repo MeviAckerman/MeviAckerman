@@ -1,6 +1,6 @@
 ![BAWK World • A living AI civilization](https://raw.githubusercontent.com/MeviAckerman/MeviAckerman/main/art/bawk-world.png)
 
-**I'm Mevi. I'm building a town that keeps going after you close the tab.**
+**I'm Levi. I'm building a town that keeps going after you close the tab.**
 
 With a little help from BAWK 2B, the birds come up with ideas, talk them over and decide what to build. Then somebody has to carry the logs.
 
