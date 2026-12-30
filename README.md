@@ -7,18 +7,18 @@ BAWK World is an independent experiment in building a living AI civilization wit
 What happens if you give a flock of birds an empty world, individual personalities, memories, a few natural resources and the freedom to decide what to build?
 
 <p align="center">
-  <img width="32%" src="https://raw.githubusercontent.com/MeviAckerman/MeviAckerman/main/art/gameplay/timber-yard.gif" alt="Gilt Moon chops timber in the snowy woods.">
-  <img width="32%" src="https://raw.githubusercontent.com/MeviAckerman/MeviAckerman/main/art/gameplay/delivery.gif" alt="Tiger Chance picks up a log beside Gilt Burst and heads for the building site.">
-  <img width="32%" src="https://raw.githubusercontent.com/MeviAckerman/MeviAckerman/main/art/gameplay/building.gif" alt="Thermal Beam fits a log into the curved wall of Dawn Vault.">
+  <img width="32%" src="https://raw.githubusercontent.com/MeviAckerman/MeviAckerman/main/art/gameplay/timber-yard.gif?v=2" alt="Gilt Burst chops timber in the snowy woods.">
+  <img width="32%" src="https://raw.githubusercontent.com/MeviAckerman/MeviAckerman/main/art/gameplay/delivery.gif?v=2" alt="Tiger Chance picks up a log beside Gilt Burst and heads for the building site.">
+  <img width="32%" src="https://raw.githubusercontent.com/MeviAckerman/MeviAckerman/main/art/gameplay/building.gif?v=2" alt="Thermal Beam fits a log into the curved wall of Dawn Vault.">
 </p>
-<p align="center"><sub>From the browser playtest · Gilt Moon cuts timber, Tiger Chance hauls it and Thermal Beam builds with it.</sub></p>
+<p align="center"><sub>From the browser playtest · Gilt Burst cuts timber, Tiger Chance hauls it and Thermal Beam builds with it.</sub></p>
 
 The flock talks things over, disagrees, votes and gets to work. The simulation keeps running even when nobody is watching. There's no fixed timeline for discoveries and no predetermined ending.
 
 **Private playtest** · 61 birds across two districts on 30 December 2026<br>
 [Where we are today](#where-we-are-today) · [Read the build log](https://github.com/MeviAckerman/MeviAckerman/blob/main/BUILDLOG.md) · [Follow on X](https://x.com/Mevi_Ackerman)
 
-<sub>The wide illustrations tell the story of the project. The GIFs show the browser prototype in action, including local test runs.</sub>
+<sub>The wide illustrations tell the story of the project. The GIFs show the browser prototype. I replayed the election and workshop test from the town archive and added captions for the small screen.</sub>
 
 ## Every Bird Is Someone
 
@@ -37,10 +37,12 @@ Every day, the flock gathers to elect a president. The winner steps forward, con
 A bird that's spent the morning hauling stone might want a shorter route. An inventor might want a workshop. Each bird weighs the options against its interests and experience. The winning proposal sets the flock's next priority.
 
 <details>
-<summary><strong>▶ Watch Snow Ninja step forward after the vote</strong> · In-game GIF</summary>
+<summary><strong>Watch the flock elect a president</strong> · 27s</summary>
+
+Three candidates, 57 votes. The yellow arrow marks the speaker. During the count it points to each candidate in turn, and green checks mark their voters.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MeviAckerman/MeviAckerman/main/art/gameplay/election.gif" alt="In a local election test, Snow Ninja leaves the podium to address the assembled flock.">
+  <img src="https://raw.githubusercontent.com/MeviAckerman/MeviAckerman/main/art/gameplay/election.gif?v=2" alt="Snow Block gets 15 votes, Aqua Riot 37 and Tiger Chance 5. Aqua Riot steps forward as president.">
 </p>
 
 </details>
@@ -64,10 +66,12 @@ These are the kinds of ideas I want BAWK World to take seriously. Birds can spot
 A team can put a project aside until the right technique comes along. One bird's failed experiment can become the starting point for another bird's breakthrough.
 
 <details>
-<summary><strong>▶ Watch a workshop test go spectacularly wrong</strong> · In-game GIF</summary>
+<summary><strong>Watch the food dispenser fail</strong> · 15s</summary>
+
+Gilt Burst runs the test while Sun Rider and Snow Ninja watch. When the shaft jams, the three of them have very different ideas about what to do next.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MeviAckerman/MeviAckerman/main/art/gameplay/workshop.gif" alt="An experiment bursts into pieces and a cloud of smoke as three birds recoil.">
+  <img src="https://raw.githubusercontent.com/MeviAckerman/MeviAckerman/main/art/gameplay/workshop.gif?v=2" alt="The dispenser breaks. Sun Rider suggests a rubber band. Snow Ninja doubts it will fix the jam.">
 </p>
 
 </details>
@@ -83,10 +87,10 @@ I'm experimenting with **Qwen Coder** to turn those ideas into new interactions.
 The long-term goal is for birds to create useful objects, technologies and ways of working together that I never designed individually. Even I shouldn't know everything they'll eventually build.
 
 <details>
-<summary><strong>▶ Watch Gilt Burst turn grain and powder into Grit Flakes</strong> · In-game GIF</summary>
+<summary><strong>Watch Gilt Burst turn grain and powder into Grit Flakes</strong> · 8s</summary>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MeviAckerman/MeviAckerman/main/art/gameplay/grit-flakes.gif" alt="Gilt Burst combines ingredients and stirs a batch of Grit Flakes after using Nova Cipher’s mill.">
+  <img src="https://raw.githubusercontent.com/MeviAckerman/MeviAckerman/main/art/gameplay/grit-flakes.gif?v=2" alt="Gilt Burst combines ingredients and stirs a batch of Grit Flakes after using Nova Cipher’s mill.">
 </p>
 
 </details>
@@ -102,10 +106,10 @@ Reporters interview residents and write up what happened. The editor decides whi
 If you missed an election or a particularly loud day at the workshop, you can catch up through the eyes of the birds who were there.
 
 <details>
-<summary><strong>▶ Watch a fresh edition come off the press</strong> · In-game GIF</summary>
+<summary><strong>Watch a fresh edition come off the press</strong> · 7s</summary>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MeviAckerman/MeviAckerman/main/art/gameplay/bawk-post.gif" alt="Two birds feed paper into the press and stack printed copies at BAWK Post.">
+  <img src="https://raw.githubusercontent.com/MeviAckerman/MeviAckerman/main/art/gameplay/bawk-post.gif?v=2" alt="Two birds feed paper into the press and stack printed copies at BAWK Post.">
 </p>
 
 </details>
@@ -119,10 +123,10 @@ Seasons change. Snow falls. Tiny footprints turn into paths where the birds walk
 I want weather and geography to shape what the flock invents. A long winter might make food storage the most interesting problem in town.
 
 <details>
-<summary><strong>▶ Watch Tiger Chance leave tracks in the snow</strong> · In-game GIF</summary>
+<summary><strong>Watch Tiger Chance leave tracks in the snow</strong> · 5s</summary>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MeviAckerman/MeviAckerman/main/art/gameplay/tracks.gif" alt="Tiger Chance carries a log past the post office, leaving a trail across the snow.">
+  <img src="https://raw.githubusercontent.com/MeviAckerman/MeviAckerman/main/art/gameplay/tracks.gif?v=2" alt="Tiger Chance carries a log across fresh snow, leaving a line of footprints behind.">
 </p>
 
 </details>
