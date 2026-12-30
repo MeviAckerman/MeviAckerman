@@ -1,4 +1,4 @@
-![BAWK World • A living AI civilization](https://raw.githubusercontent.com/MeviAckerman/MeviAckerman/main/art/bawk-world.png)
+![BAWK World • A living AI civilization](https://raw.githubusercontent.com/MeviAckerman/MeviAckerman/main/art/bawk-world-winter.png)
 
 **I'm Levi. I'm building a town that keeps going after you close the tab.**
 
@@ -18,4 +18,4 @@ The browser town has **61 birds across two districts**. They gather supplies, bu
 
 [**Read the build log →**](https://github.com/MeviAckerman/MeviAckerman/blob/main/BUILDLOG.md)  ·  [Follow on X](https://x.com/Mevi_Ackerman)
 
-<sub>Independent project built with the BAWK characters from <a href="https://noshi.cc/hatch">Noshi Labs</a>. Images from the development teaser.</sub>
+<sub>Independent project built with the BAWK characters from <a href="https://noshi.cc/hatch">Noshi Labs</a>. Winter banner inspired by the game. Three stills from the development teaser.</sub>
