@@ -141,6 +141,17 @@ You might inspire a breakthrough.
 
 Or get told to mind your own business.
 
+<details>
+<summary><strong>Watch a chat with Sun Rider</strong> · 10s</summary>
+
+I asked Sun Rider who he voted for in a different election. This replay shows the first and last sentences of his answer in the browser playtest.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MeviAckerman/MeviAckerman/main/art/gameplay/sun-rider-chat.gif" alt="You ask, “Who got your vote?” Sun Rider replies, “I voted for Sun Rider. … The flock chose Snow Cipher.”">
+</p>
+
+</details>
+
 ## A Growing Population
 
 ![Two birds welcome a new purple chick hatching on the village pier.](https://raw.githubusercontent.com/MeviAckerman/MeviAckerman/main/art/chapters/09-arrivals.webp)
