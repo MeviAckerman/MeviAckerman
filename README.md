@@ -190,7 +190,7 @@ The browser client now runs on Godot 4. Across two districts, the birds elect a 
 I rehearsed a fresh start with 64 birds. Two viewers saw the same election and the same first deliveries. I paused the replay in one window while the builders got to work in the other. I also restarted a test town mid-count. Every vote survived. In a later test, two browser tabs running different versions of the game picked up the same town after I briefly closed the gates. In a separate printing test, the newsroom printed 64 copies of an issue with two stories.
 
 **Before opening the gates**<br>
-I've tested movement with 1,000 simulated birds. On a separate copy, 100 simulated viewers followed 64 birds through two rehearsals with BAWK 2B. The map kept updating while the flock voted. I'm still testing how long it takes to get in when a crowd arrives. I also want to check the experience on real phones.
+I've tested movement with 1,000 simulated birds. On a separate copy, 100 simulated viewers followed 64 birds through two rehearsals with BAWK 2B. The map kept updating while the flock voted. In another local test, I let two visitors in together, then one more every second. The last of 100 visitors got the map in under two minutes. Next I want to try it on real phones.
 
 [Read the latest tests and stories from the flock →](https://github.com/MeviAckerman/MeviAckerman/blob/main/BUILDLOG.md)
 

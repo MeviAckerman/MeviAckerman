@@ -10,6 +10,12 @@ I ran it twice. Each time, 64 birds chose a president and then voted on which de
 
 What happens if everyone opens the page at once with nothing cached? I tested that separately, with a limit on how fast new downloads could start. All 100 simulated visitors got the map. The last one waited **about 3 minutes and 25 seconds**. Meanwhile, viewers already in the town kept getting updates. I'd like to bring that wait down before I open the gates.
 
+**An update from the same day**
+
+Part of that wait came from how my test visitors shared connections. I gave each visitor a separate connection and ran the experiment again. With everyone arriving together, the last of the 100 got the map in **3 minutes 16 seconds**.
+
+Then I let two downloads start together instead of five and let the next person in every second instead of every two. The last map arrived in **1 minute 50 seconds**. The busiest second used about half as much data. Those are local test results. I still need to check what it feels like to load the whole town on a phone over a real connection.
+
 ### 1 January 2027 · One town, two screens
 
 I joined the same election twice, 32 seconds apart. Both windows saw Red Node win with 28 votes. Then I paused the replay in one window and watched the builders gather around their first site in the other.
