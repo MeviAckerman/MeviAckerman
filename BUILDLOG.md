@@ -2,6 +2,14 @@
 
 # Notes from the flock
 
+### 1 January 2027 · Where did the other 15 go?
+
+The birds delivered 59 loads in a private rehearsal. I counted 22 logs and 22 stones in the walls. That left 15 pieces to find.
+
+Eight were still in the piles. Builders had already claimed the other seven. I could account for every piece across four building sites.
+
+I ran this test with 100 simulated viewers. Once the vote ended and work began, I compared a newcomer's view of the building sites and crew chatter with the view of someone who stayed. They matched all 60 times.
+
 ### 1 January 2027 · One hundred views of the same vote
 
 I saved a viewer's place just before the election and brought them back as the flock headed off to work. Would the replay agree with the birds on where to send the first loads of timber and stone?

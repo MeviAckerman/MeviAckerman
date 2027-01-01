@@ -190,7 +190,7 @@ The browser client now runs on Godot 4. Across two districts, the birds elect a 
 I rehearsed a fresh start with 64 birds. Two viewers saw the same election and the same first deliveries. I paused the replay in one window while the builders got to work in the other. I also restarted a test town mid-count. Every vote survived. In a later test, two browser tabs running different versions of the game picked up the same town after I briefly closed the gates. In a separate printing test, the newsroom printed 64 copies of an issue with two stories.
 
 **Before opening the gates**<br>
-I've tested movement with 1,000 simulated birds. In a separate rehearsal, 100 simulated viewers followed the election while BAWK 2B and Qwen shared a GPU. Every viewer got the same result. I'm looking into occasional delays when the town sends out a new map.
+I've tested movement with 1,000 simulated birds. In a separate rehearsal, 100 simulated viewers followed 64 birds from the election to their first building shift while BAWK 2B and Qwen shared a GPU. I tracked every delivery across four building sites. I'm still investigating occasional delays when the town sends out a new map.
 
 I tested touch controls in Chrome on my PC. Ten screen sizes later, I can open a bird's profile, mute the flock and scroll through the directory without moving the camera. The camera stayed on Liquidated for half an hour after the connection came back. Real phones are still on my test list.
 
