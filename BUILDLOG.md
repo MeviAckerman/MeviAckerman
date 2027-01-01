@@ -2,13 +2,26 @@
 
 # Notes from the flock
 
-### 1 January 2027 · Still following Liquidated
+### 1 January 2027 · One town, two screens
+
+I joined the same election twice, 32 seconds apart. Both windows saw Red Node win with 28 votes. Then I paused the replay in one window and watched the builders gather around their first site in the other.
+
+<p align="center">
+  <img width="75%" src="./art/gameplay/first-site-live.png" alt="Birds gather around the first building site in the live desktop view.">
+  <img width="22%" src="./art/gameplay/first-vote-replay.png" alt="The paused replay shows 39 votes for the oldest project and 25 for the shortest queue.">
+</p>
+
+<p align="center"><sub>Godot rehearsal with test votes · Desktop and an emulated phone screen, moments apart in the same town.</sub></p>
+
+The replay shows the second vote. Which delivery should come first? **39 birds** picked the oldest project. The other **25** wanted the shortest queue.
+
+**What if I lose my connection?**
 
 I cut the browser's connection while I was following Liquidated. The town kept moving. When the map caught up, I was still following the same bird, with sound switched on. No refresh, no hunting through the snow for a tiny hood.
 
 That worked in Chrome at desktop size and with a phone screen emulated. I also gave a copy of the town a crowd. **100 simulated viewers** checked in on the same 64 birds for 35 minutes. Every viewer saw the map change on every round.
 
-That test covered the map feed alone. The next question is what happens when people load the whole world at once, just as the flock is trying to elect a president.
+That crowd test covered the map feed alone. I still want to see how it feels on real phones when everyone arrives at once.
 
 ### 1 January 2027 · The lab had to wait
 
