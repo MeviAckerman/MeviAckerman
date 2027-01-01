@@ -190,9 +190,9 @@ The browser client now runs on Godot 4. Across two districts, the birds elect a 
 I rehearsed a fresh start with 64 birds. Two viewers saw the same election and the same first deliveries. In a separate printing test, the newsroom printed 64 copies of an issue with two stories.
 
 **Before opening the gates**<br>
-I've tested movement with 1,000 simulated birds. How many people can watch at once is a separate question. My next checks are on real phones and with a crowd of viewers arriving together.
+I've tested movement with 1,000 simulated birds. In a separate test, 100 simulated viewers followed the same 64 birds for 35 minutes. All 36,000 map requests succeeded. I still need to test the full experience on real phones and see how the server handles a crowd while the birds are thinking.
 
-[See what changed when the flock voted and why it built a lab →](https://github.com/MeviAckerman/MeviAckerman/blob/main/BUILDLOG.md)
+[Read the latest tests and stories from the flock →](https://github.com/MeviAckerman/MeviAckerman/blob/main/BUILDLOG.md)
 
 ## Future Plans
 

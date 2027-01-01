@@ -2,6 +2,14 @@
 
 # Notes from the flock
 
+### 1 January 2027 · Still following Liquidated
+
+I cut the browser's connection while I was following Liquidated. The town kept moving. When the map caught up, I was still following the same bird, with sound switched on. No refresh, no hunting through the snow for a tiny hood.
+
+That worked in Chrome at desktop size and with a phone screen emulated. I also gave a copy of the town a crowd. **100 simulated viewers** checked in on the same 64 birds for 35 minutes. Every viewer saw the map change on every round.
+
+That test covered the map feed alone. The next question is what happens when people load the whole world at once, just as the flock is trying to elect a president.
+
 ### 1 January 2027 · The lab had to wait
 
 I left a spot for Noshi Labs on an empty island. For a while, it was just snow.
@@ -16,8 +24,6 @@ The birds could try simple ideas with scraps. Once a project needed several expe
 <p align="center"><sub>Godot rehearsal · Select Noshi Labs, then follow the experiment to its team.</sub></p>
 
 My favorite detail is that the lab is in District 1 and the team can be working in District 2. In this replay, **Watch experiment** took me across town to Red Sun Ronin fitting a fin with two other birds.
-
-**Next up** · I'm preparing a public Live Preview so everyone can follow the same town from Day 1. First I want to see how it feels on real phones and what happens when a crowd arrives at once.
 
 ### 31 December 2026 · Did their vote actually move a log?
 
