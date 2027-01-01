@@ -192,7 +192,7 @@ I rehearsed a fresh start with 64 birds. Two viewers saw the same election and t
 **Before opening the gates**<br>
 I've tested movement with 1,000 simulated birds. On a separate copy, 100 simulated viewers followed 64 birds through two rehearsals with BAWK 2B. The map kept updating while the flock voted. In another local test, I let two visitors in together, then one more every second. The last of 100 visitors got the map in under two minutes.
 
-I also tested what happens if you lose your connection while following a bird. When the map came back, the camera was still on Liquidated. Next I want to try a long visit on a real phone.
+I tested touch controls in Chrome on my PC with a phone screen simulated. The camera stayed on Liquidated through a screen rotation, a frozen tab and a lost connection. I still want to try a long visit on a real phone.
 
 [Read the latest tests and stories from the flock →](https://github.com/MeviAckerman/MeviAckerman/blob/main/BUILDLOG.md)
 

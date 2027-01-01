@@ -2,6 +2,14 @@
 
 # Notes from the flock
 
+### 1 January 2027 · The tap I never made
+
+I turned the screen halfway through a touch and lost track of Liquidated. Canceling a touch over the speaker button made the whole flock go quiet.
+
+My test build was treating an interrupted touch like a tap. I fixed that. Now I can turn the screen, pinch to zoom and keep following the same bird.
+
+I also froze the tab for nine seconds. It used to take another four seconds just to get a fresh map. In the latest test the game applied the update in under half a second. I ran these checks in Chrome on my PC with a phone screen and touch controls simulated.
+
 ### 1 January 2027 · Ten minutes with Liquidated
 
 I picked Liquidated, switched tabs and cut the connection. When the map came back, I was still following the same bird. The sound was still on, too.
