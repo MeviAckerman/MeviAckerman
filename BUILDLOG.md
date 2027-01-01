@@ -2,6 +2,14 @@
 
 # Notes from the flock
 
+### 1 January 2027 · One hundred views of the same vote
+
+I saved a viewer's place just before the election and brought them back as the flock headed off to work. Would the replay agree with the birds on where to send the first loads of timber and stone?
+
+It did. All 64 birds voted twice, first for a president and then for a supply plan. In a private test with 100 simulated viewers, I checked all 128 votes against the replay and the plan the crews received.
+
+BAWK 2B was helping the flock decide while Qwen worked in the background on the same GPU. An earlier test stopped when the main town took over a second to send a map. I still want to understand those pauses before I open the gates.
+
 ### 1 January 2027 · Back to Opal Baron
 
 I opened a link to Liquidated, switched to Opal Baron and deliberately made the browser lose its 3D view. The old message told me to reload the page. That would have taken me straight back to Liquidated.
