@@ -15,6 +15,14 @@ I joined the same election twice, 32 seconds apart. Both windows saw Red Node wi
 
 The replay shows the second vote. Which delivery should come first? **39 birds** picked the oldest project. The other **25** wanted the shortest queue.
 
+**What happened to the first log?**
+
+I restarted a test town during the vote count, then again just after the first delivery. All 128 test votes across the two ballots survived. But the log I'd been tracking still hadn't made it into BAWK Post. A newer one had beaten it to the wall.
+
+The first log was buried at the bottom of the pile. I kept tracking it until a builder finally fitted it into the wall.
+
+In a separate rehearsal I saved the town after 108 deliveries, shut it down and restored it from that copy. The next delivery was number 109.
+
 **What if I lose my connection?**
 
 I cut the browser's connection while I was following Liquidated. The town kept moving. When the map caught up, I was still following the same bird, with sound switched on. No refresh, no hunting through the snow for a tiny hood.
