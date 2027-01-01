@@ -2,6 +2,14 @@
 
 # Notes from the flock
 
+### 1 January 2027 · The first bird to fall asleep
+
+One bird took a nap and the whole town seemed to freeze for a moment. The culprit was the little **Z** above its head.
+
+I staged the same nap twice with Liquidated. The first time, the browser had to draw that letter as 3D text. The second time, I built it out of the same shapes the town already uses. The longest gap between frames around that first Z dropped from 359 to 30 milliseconds in Chrome with a phone screen simulated on my PC.
+
+Then I left the flock alone for nine minutes. A bird fell asleep on its own. The rest of the town kept moving.
+
 ### 1 January 2027 · A crowd at the gate
 
 It took three candidates seven tries to get their first campaign promises ready. During that rehearsal, **100 simulated viewers** kept checking the map while BAWK 2B worked through the election on a separate computer.
