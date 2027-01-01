@@ -192,7 +192,9 @@ I rehearsed a fresh start with 64 birds. Two viewers saw the same election and t
 **Before opening the gates**<br>
 I've tested movement with 1,000 simulated birds. In a separate rehearsal, 100 simulated viewers followed 64 birds from the election to their first building shift while BAWK 2B and Qwen shared a GPU.
 
-I also tested coming back after missing several minutes of construction. All six times, the returning viewer caught up with the flock. I'm still checking how quickly the town loads on a slow connection.
+I also tested coming back after missing several minutes of construction. All six times, the returning viewer caught up with the flock.
+
+I took 4.3 MB off the first download. With Chrome limited to 5 Mbps on my PC, I saw Liquidated in about 42 seconds, down from 49. That's still a long wait.
 
 I tested touch controls in Chrome on my PC. Ten screen sizes later, I can open a bird's profile, mute the flock and scroll through the directory without moving the camera. The camera stayed on Liquidated for half an hour after the connection came back. Real phones are still on my test list.
 

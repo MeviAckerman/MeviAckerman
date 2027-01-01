@@ -2,6 +2,14 @@
 
 # Notes from the flock
 
+### 1 January 2027 · Seven seconds closer to Liquidated
+
+I opened a link to Liquidated with an empty browser cache and timed how long it took to see him. At 5 Mbps on my PC, I had almost 49 seconds to wonder what he was up to.
+
+I tried a different way of compressing the same town. All 64 birds were still there, the download was 4.3 MB smaller, and I saw Liquidated in about 42 seconds. On a second visit, Chrome reused the whole engine and downloaded just the one bird model I had changed for the test.
+
+When I tried 100 simulated arrivals together, the group downloaded about 430 MB less. The last viewer still waited almost two minutes for the map. I want to shorten that queue too.
+
 ### 1 January 2027 · The town kept building
 
 I wanted to know what you'd see if you stepped away for a few minutes while the flock was building. Would you come back to a pile of logs that had already become a wall?
