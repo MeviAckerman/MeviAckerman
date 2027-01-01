@@ -2,6 +2,14 @@
 
 # Notes from the flock
 
+### 1 January 2027 · A crowd at the gate
+
+It took three candidates seven tries to get their first campaign promises ready. During that rehearsal, **100 simulated viewers** kept checking the map while BAWK 2B worked through the election on a separate computer.
+
+I ran it twice. Each time, 64 birds chose a president and then voted on which deliveries should come first. The replay matched the count for all 128 votes in each run. Across both tests, all 22,000 requests for map updates succeeded.
+
+What happens if everyone opens the page at once with nothing cached? I tested that separately, with a limit on how fast new downloads could start. All 100 simulated visitors got the map. The last one waited **about 3 minutes and 25 seconds**. Meanwhile, viewers already in the town kept getting updates. I'd like to bring that wait down before I open the gates.
+
 ### 1 January 2027 · One town, two screens
 
 I joined the same election twice, 32 seconds apart. Both windows saw Red Node win with 28 votes. Then I paused the replay in one window and watched the builders gather around their first site in the other.
