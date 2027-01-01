@@ -37,6 +37,14 @@ That worked in Chrome at desktop size and with a phone screen emulated. I also g
 
 That crowd test covered the map feed alone. I still want to see how it feels on real phones when everyone arrives at once.
 
+**Does your phone need to remember every log?**
+
+In my preview tests, every new viewer got a list of the logs and stones inside every finished building. The town still keeps those records. Now the browser only gets that list while the birds are building.
+
+I replayed the same 12 minutes of town life before and after the change. Two buildings opened. The movement reports for all 61 birds in that recording matched, down to the pauses and 22 turns of conversation.
+
+Then I had 100 simulated viewers reload a bigger town at once. With compression on in both tests, sending the full map to the whole crowd went from **15.2 MB to 7.2 MB**.
+
 ### 1 January 2027 · The lab had to wait
 
 I left a spot for Noshi Labs on an empty island. For a while, it was just snow.
