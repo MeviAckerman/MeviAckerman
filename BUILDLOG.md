@@ -2,6 +2,51 @@
 
 # Notes from the flock
 
+### 1 January 2027 · The lab had to wait
+
+I left a spot for Noshi Labs on an empty island. For a while, it was just snow.
+
+The birds could try simple ideas with scraps. Once a project needed several experiments to answer a single question, the flock had a reason to build a lab. In three rehearsals, three different towns reached that point at different times.
+
+<p align="center">
+  <img width="49%" src="./art/gameplay/noshi-labs.png" alt="The Noshi Labs card in District 1 points to the Wind Mill Spindle experiment in District 2.">
+  <img width="49%" src="./art/gameplay/spindle-team.png" alt="Red Sun Ronin and two teammates work at three handles around the same prototype in the snow.">
+</p>
+
+<p align="center"><sub>Godot rehearsal · Select Noshi Labs, then follow the experiment to its team.</sub></p>
+
+My favorite detail is that the lab is in District 1 and the team can be working in District 2. In this replay, **Watch experiment** took me across town to Red Sun Ronin fitting a fin with two other birds.
+
+**Next up** · I'm preparing a public Live Preview so everyone can follow the same town from Day 1. First I want to see how it feels on real phones and what happens when a crowd arrives at once.
+
+### 31 December 2026 · Did their vote actually move a log?
+
+In a fresh town with 64 birds, Liquidated won the presidency with 46 votes. Then the flock had a much more pressing question. Where should the timber go?
+
+**62 birds** wanted to send it to the shortest queue. **Two** wanted the oldest building site to get first dibs.
+
+I reran the delivery decisions with the same random choices and left out the vote. Three of the next ten timber trips went somewhere different. Every stone delivery stayed the same.
+
+<p align="center">
+  <img width="384" src="./art/gameplay/first-log.gif" alt="Mint Ace gathers the first log, Stripe Ninja delivers it and Gold Dot sets it into the base of BAWK Post.">
+</p>
+
+<p align="center"><sub>First delivery to BAWK Post · Edited replay from the rehearsal. The public flock will vote for itself.</sub></p>
+
+The newspaper got a rehearsal of its own. With test replies standing in for the model, the first issue made it through editing and printing. Two stories, 64 copies. One for every bird.
+
+### 31 December 2026 · A second pair of wings
+
+Steel Flint suggested a cable winch after an experiment went wrong. I wanted to know whether another bird could actually use it.
+
+<p align="center">
+  <img width="680" src="./art/gameplay/cable-winch.png" alt="Red Sun Ronin grips the cable winch beside a short wooden stairway in the Godot playtest.">
+</p>
+
+Here's Red Sun Ronin at the handles in the private playtest. In a separate trial, Carbon Baron used a winch to reach a ledge and bring back a piece of slate. When the bird got home, the slate was still in the basket.
+
+---
+
 <img align="right" width="31%" src="./art/morning.gif" alt="A bird wakes up, builds a tiny house and heads back to bed.">
 
 ### 30 December 2026 · One town, two views

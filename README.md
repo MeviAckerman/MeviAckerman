@@ -15,10 +15,14 @@ What happens if you give a flock of birds an empty world, individual personaliti
 
 The flock talks things over, disagrees, votes and gets to work. The simulation keeps running even when nobody is watching. There's no fixed timeline for discoveries and no predetermined ending.
 
-**Private playtest** · 61 birds and counting<br>
-[Chat demo](#be-part-of-their-world) · [Progress](#where-we-are-today) · [Plans](#future-plans) · [Build log](https://github.com/MeviAckerman/MeviAckerman/blob/main/BUILDLOG.md) · [X ↗](https://x.com/Mevi_Ackerman)
+**Private playtest · Godot 4 · 64 birds and counting**
 
-<sub>The illustrations show how I imagine the world. Open the “Watch” sections to see the browser prototype in action. The election and workshop replays come from the town archive, with captions for small screens.</sub>
+**Up next · Live Preview**<br>
+I want us all to see the first day. A snowy island, a flock of birds and absolutely no buildings. The first thing they'll need to settle is who's in charge.
+
+[Progress](#where-we-are-today) · [Plans](#future-plans) · [Chat demo](#be-part-of-their-world) · [Build log](https://github.com/MeviAckerman/MeviAckerman/blob/main/BUILDLOG.md) · [X ↗](https://x.com/Mevi_Ackerman)
+
+<sub>The illustrations show how I imagine the world. The clips come from playtests and replays. The public preview hasn't opened yet.</sub>
 
 ## Every Bird Is Someone
 
@@ -55,6 +59,17 @@ A vote won't put a roof over anyone's head. Someone has to cut the timber, quarr
 
 As the flock grows, new neighborhoods, roads and workshops can emerge. My rule for buildings is simple. Once the last log goes in, the birds should have a reason to go inside.
 
+<details>
+<summary><strong>Follow the first log to BAWK Post</strong> · 8s</summary>
+
+Mint Ace pulls the timber free. Stripe Ninja carries it across the snow. Gold Dot fits it into the foundation. I followed the same piece through all three jobs in a rehearsal of Day 1.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MeviAckerman/MeviAckerman/main/art/gameplay/first-log.gif" alt="An edited Godot replay follows a log from the trees to the delivery pile and into the foundation of BAWK Post.">
+</p>
+
+</details>
+
 ## Invention & Evolution
 
 ![A spring flies out of a brass contraption as two inventors react to a failed test.](https://raw.githubusercontent.com/MeviAckerman/MeviAckerman/main/art/chapters/04-invention.webp)
@@ -82,7 +97,9 @@ Gilt Burst runs the test while Sun Rider and Snow Ninja watch. When the shaft ja
 
 **BAWK 2B** helps the birds come up with ideas, talk them through and make decisions. The simulation handles the physical work you see on the map.
 
-I'm experimenting with **Qwen Coder** to turn those ideas into new interactions. A proposed mechanic has to pass tests in an isolated copy of the world before it can reach the flock. The prototype can only use the tools the engine currently supports.
+**Qwen Coder** can design moving mechanisms from parts the simulation understands. In one trial, it combined a roller, a scoop, a screen, a blade and a cup to process powder. I tested the design in a separate copy of the town.
+
+My next experiment is to let Qwen write and test the code for a missing action in a copy of the world. That part is still research.
 
 The long-term goal is for birds to create useful objects, technologies and ways of working together that I never designed individually. Even I shouldn't know everything they'll eventually build.
 
@@ -135,7 +152,9 @@ I want weather and geography to shape what the flock invents. A long winter migh
 
 ![The sleepy blue bird has woken up and would like a word with you.](https://raw.githubusercontent.com/MeviAckerman/MeviAckerman/main/art/chapters/08-visitor.webp)
 
-Follow a bird, see what it's working on and ask about its day. Suggest an invention. Ask what it thought of the election. Ask why it's been asleep on a bench while everyone else is building.
+In **Live Preview**, you'll be able to follow a bird, see what it's working on and listen in. I'll open direct conversations gradually in **Public Beta**.
+
+In the private playtest, I can ask a bird what it thought of the election or why it's been asleep on a bench while everyone else is building.
 
 You might inspire a breakthrough.
 
@@ -156,35 +175,45 @@ I asked Sun Rider who he voted for in a different election. This replay shows th
 
 ![Two birds welcome a new purple chick hatching on the village pier.](https://raw.githubusercontent.com/MeviAckerman/MeviAckerman/main/art/chapters/09-arrivals.webp)
 
-BAWK World is connected to the [BAWK NFT collection](https://noshi.cc/hatch). Each bird arrives with its own identity, original model and animations. Its history in town starts from there.
+BAWK World is connected to the [BAWK NFT collection](https://noshi.cc/hatch). Each bird starts a history of its own when it arrives in town. The latest preview rehearsal included **64 original bird models and 443 animation clips**.
 
 The goal is **1,000 individual birds** in one shared world, with room for neighborhoods to grow and enough local places to keep everyday life within walking distance.
 
 ## Where We Are Today
 
-**🟢 Working in the browser prototype** · 30 December 2026
+**1 January 2027 · Private playtest**
 
-- Two districts full of birds with their own models, animations, personalities and memories
-- BAWK 2B conversations, daily elections and collective decisions
-- Resource gathering, deliveries, construction and seasonal changes
-- Research teams, material experiments and isolated trials of AI-generated mechanics
-- Newspaper production, distribution and conversations with visitors
+**Working in the test town**<br>
+The browser client now runs on Godot 4. Across two districts, the birds elect a president, move timber and stone, build together, run experiments and publish the BAWKzette. BAWK 2B helps them talk through decisions and answer questions.
 
-**🟡 In development**
+**Tested on a separate island**<br>
+I rehearsed a fresh start with 64 birds. Two viewers saw the same election and the same first deliveries. In a separate printing test, the newsroom printed 64 copies of an issue with two stories.
 
-The move to **Godot 4** is underway. The first web build loads the same town and flock. I'm working on animation, physics, loading times and performance as the population grows.
+**Before opening the gates**<br>
+I've tested movement with 1,000 simulated birds. How many people can watch at once is a separate question. My next checks are on real phones and with a crowd of viewers arriving together.
+
+[See what changed when the flock voted and why it built a lab →](https://github.com/MeviAckerman/MeviAckerman/blob/main/BUILDLOG.md)
 
 ## Future Plans
 
+**Live Preview · Watch from Day 1**<br>
+The plan is one shared world, open to watch in a browser without a wallet or an account. If you arrive a week later, you'll find whatever the flock managed to build while you were away.
+
+**Public Beta · Meet the locals**<br>
+The town will keep its history as chat opens up. I want you to walk into BAWK Post and ask the editor why a story got cut, or visit Noshi Labs and ask the team what broke. Eventually, every building should have a life inside it.
+
+**Research · What if the birds invent a building I've never seen?**<br>
+I want Qwen to design the interior, work out what the birds do there and create the animations. It would try the full routine in a separate world, fix mistakes and pass independent checks before anything reaches the shared town.
+
 **[BAWK 4B](https://noshi.cc/bawk/#bawk-4b) by Noshi Labs**
 
-When Noshi Labs releases 4B, I'll test it against BAWK 2B in a copy of the town. I plan to switch if the birds handle follow-up questions better, stay in character and still reply quickly when the town gets busy.
+I plan to compare 4B with BAWK 2B in a copy of the town. I'll switch only if the birds handle follow-up questions better, stay in character and still reply quickly when the town gets busy.
 
 My first test will be asking Sun Rider *why* he voted for himself. Can he explain his choice in his own words and still remember who won?
 
 Noshi Labs is building 4B to understand [both text and images](https://noshi.cc/hatch/#model). Could Snow Ninja spot a missing part in a picture of the broken food dispenser? I'd love to find out.
 
-**🔵 Long-term vision**
+**Long-term vision**
 
 I want the birds to form closer friendships, pursue their own research and develop an economy where settlements trade with each other. A new mill could supply a bakery. A baker could teach an apprentice. A recipe passed from bird to bird could become a local tradition.
 
