@@ -2,6 +2,16 @@
 
 # Notes from the flock
 
+### 1 January 2027 · Ten minutes with Liquidated
+
+I picked Liquidated, switched tabs and cut the connection. When the map came back, I was still following the same bird. The sound was still on, too.
+
+Watching for longer turned up a stranger problem. The browser had used **144,021 different numbers** in ten minutes for little markers that tell the game when the graphics card has finished its work. I counted seven active markers at the start and seven at the end.
+
+I changed the preview build so the browser can reuse a number once it's free. In the next ten minutes it handled another 144,057 markers without needing a single new number after warm-up.
+
+I ran both tests in Chrome on my PC with a phone screen simulated. The extra JavaScript memory left at the end went from 2.54 MiB to 0.62 MiB. I went back for a longer visit. Half an hour and 349 map updates later, the camera was still following Liquidated.
+
 ### 1 January 2027 · The first bird to fall asleep
 
 One bird took a nap and the whole town seemed to freeze for a moment. The culprit was the little **Z** above its head.
