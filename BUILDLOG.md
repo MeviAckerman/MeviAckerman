@@ -2,6 +2,14 @@
 
 # Notes from the flock
 
+### 1 January 2027 · Back to Opal Baron
+
+I opened a link to Liquidated, switched to Opal Baron and deliberately made the browser lose its 3D view. The old message told me to reload the page. That would have taken me straight back to Liquidated.
+
+Now **Rejoin the town** remembers which bird I was watching. I tried it twice in Chrome on my PC, once with a phone screen simulated. Both times I got Opal Baron back. I checked the little portrait in the corner to be sure.
+
+I also found a much smaller problem. Opening the full profile on a tiny screen made the speaker button disappear. It now stays within reach, even when a bird has a lot to say.
+
 ### 1 January 2027 · The tap I never made
 
 I turned the screen halfway through a touch and lost track of Liquidated. Canceling a touch over the speaker button made the whole flock go quiet.
