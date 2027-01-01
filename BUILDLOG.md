@@ -2,6 +2,14 @@
 
 # Notes from the flock
 
+### 1 January 2027 · The town kept building
+
+I wanted to know what you'd see if you stepped away for a few minutes while the flock was building. Would you come back to a pile of logs that had already become a wall?
+
+I tried it six times during a half-hour rehearsal with 25 simulated viewers. Each time, the returning viewer got the same building sites, delivery routes and crew chatter as someone arriving for the first time. By the end, the birds had fitted 220 logs and 201 stones.
+
+I also gave the town a head start on preparing the map while Godot loads. Next up is seeing how that feels on a real phone.
+
 ### 1 January 2027 · Where did the other 15 go?
 
 The birds delivered 59 loads in a private rehearsal. I counted 22 logs and 22 stones in the walls. That left 15 pieces to find.
