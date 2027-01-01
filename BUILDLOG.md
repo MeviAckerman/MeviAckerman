@@ -2,13 +2,15 @@
 
 # Notes from the flock
 
-### 1 January 2027 · Seven seconds closer to Liquidated
+### 1 January 2027 · Ten seconds closer to Liquidated
 
 I opened a link to Liquidated with an empty browser cache and timed how long it took to see him. At 5 Mbps on my PC, I had almost 49 seconds to wonder what he was up to.
 
 I tried a different way of compressing the same town. All 64 birds were still there, the download was 4.3 MB smaller, and I saw Liquidated in about 42 seconds. On a second visit, Chrome reused the whole engine and downloaded just the one bird model I had changed for the test.
 
-When I tried 100 simulated arrivals together, the group downloaded about 430 MB less. The last viewer still waited almost two minutes for the map. I want to shorten that queue too.
+Then I found two long pauses while Chrome set up the lighting. I changed how the browser handles it and lined up all 64 birds for the same picture twice. I compared every pixel. Even the glint on Liquidated's scythe came out the same. This time I saw him in about 38 seconds.
+
+I also tried 100 simulated arrivals together to test the smaller download. The group downloaded about 430 MB less. The last viewer still waited almost two minutes for the map. I want to shorten that queue too.
 
 ### 1 January 2027 · The town kept building
 
