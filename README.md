@@ -187,7 +187,7 @@ The goal is **1,000 individual birds** in one shared world, with room for neighb
 The browser client now runs on Godot 4. Across two districts, the birds elect a president, move timber and stone, build together, run experiments and publish the BAWKzette. BAWK 2B helps them talk through decisions and answer questions.
 
 **Tested on a separate island**<br>
-I rehearsed a fresh start with 64 birds. Two viewers saw the same election and the same first deliveries. I paused the replay in one window while the builders got to work in the other. I also restarted a test town mid-count. Every vote survived. In a separate printing test, the newsroom printed 64 copies of an issue with two stories.
+I rehearsed a fresh start with 64 birds. Two viewers saw the same election and the same first deliveries. I paused the replay in one window while the builders got to work in the other. I also restarted a test town mid-count. Every vote survived. In a later test, two browser tabs running different versions of the game picked up the same town after I briefly closed the gates. In a separate printing test, the newsroom printed 64 copies of an issue with two stories.
 
 **Before opening the gates**<br>
 I've tested movement with 1,000 simulated birds. In a separate test, 100 simulated viewers followed the same 64 birds for 35 minutes. All 36,000 map requests succeeded. I still need to test the full experience on real phones and see how the server handles a crowd while the birds are thinking.

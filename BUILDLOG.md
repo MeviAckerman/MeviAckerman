@@ -23,6 +23,12 @@ The first log was buried at the bottom of the pile. I kept tracking it until a b
 
 In a separate rehearsal I saved the town after 108 deliveries, shut it down and restored it from that copy. The next delivery was number 109.
 
+**Does the new bird get a vote?**
+
+I added one test bird between two elections and moved the town clock ahead. The second election had 65 voters. The first replay still counted 64.
+
+In that rehearsal I gave the two presidents different priorities. The crews had delivered 13 loads of wood and stone when they headed out to vote. The count stayed at 13 through the meeting. Just over two minutes after they got back, it was 42.
+
 **What if I lose my connection?**
 
 I cut the browser's connection while I was following Liquidated. The town kept moving. When the map caught up, I was still following the same bird, with sound switched on. No refresh, no hunting through the snow for a tiny hood.
