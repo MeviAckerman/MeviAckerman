@@ -2,6 +2,14 @@
 
 # Notes from the flock
 
+### 2 January 2027 · A place in line
+
+I sent 100 simulated visitors to the same bird at once. With the old entrance they kept trying to get in at the same time. In one run I counted 678 retries.
+
+I gave each waiting tab a place in line and tested it three more times on a separate copy. Nobody hit the download limit in those runs. The last visitor got the map after about 108 seconds. That's still a wait, so the page now shows how many people are ahead and checks again on its own.
+
+I also froze a Chrome tab long enough to lose its place. When I brought it back, it picked up a new spot and went through once, without a refresh.
+
 ### 2 January 2027 · Delivery number 109
 
 The first thing I checked after restoring the test island was the delivery count. The birds had made 108 trips before the backup. Then I saw 109. The same president was still in office.

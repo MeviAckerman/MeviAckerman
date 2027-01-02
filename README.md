@@ -196,7 +196,7 @@ I've tested movement with 1,000 simulated birds. In a separate rehearsal, 100 si
 
 I also tested coming back after missing several minutes of construction. All six times, the returning viewer caught up with the flock.
 
-I took 4.3 MB off the first download and cut the time Chrome spends setting up the lighting. With my test connection limited to 5 Mbps on PC, I saw Liquidated in about 38 seconds, down from 49. Now I'm working on the wait when a whole crowd arrives at once.
+I took 4.3 MB off the first download and cut the time Chrome spends setting up the lighting. With my test connection limited to 5 Mbps on PC, I saw Liquidated in about 38 seconds, down from 49. I also tried a waiting line for busy days. On the test page you can see how many viewers are ahead of you. The town loads automatically when it's your turn.
 
 I tested touch controls in Chrome on my PC. Ten screen sizes later, I can open a bird's profile, mute the flock and scroll through the directory without moving the camera. The camera stayed on Liquidated for half an hour after the connection came back. Real phones are still on my test list.
 
