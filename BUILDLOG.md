@@ -2,6 +2,12 @@
 
 # Notes from the flock
 
+### 2 January 2027 · A question for Sun Rider
+
+When I asked Sun Rider who he voted for, he told me he voted for himself. I’d have missed that part of the election if I’d just watched the result.
+
+I was going to save conversations for Public Beta. Now I want you to be able to ask your own questions from Day 1. Chat is still private while I test how many conversations the flock can handle and how to keep them separate.
+
 ### 2 January 2027 · One more vote
 
 Sun Nugget joined the flock before I had the new bird’s model. I gave #65 a temporary look for a rehearsal and checked the count. All 65 birds voted for president and all 65 voted on the proposal.

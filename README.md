@@ -152,7 +152,7 @@ I want weather and geography to shape what the flock invents. A long winter migh
 
 ![The sleepy blue bird has woken up and would like a word with you.](https://raw.githubusercontent.com/MeviAckerman/MeviAckerman/main/art/chapters/08-visitor.webp)
 
-In **Live Preview**, you'll be able to follow a bird, see what it's working on and listen in. I'll open direct conversations gradually in **Public Beta**.
+I want you to be able to pick any bird in **Live Preview** and ask what it’s up to. Before I open the gates, I need to check that two people can talk to the same bird without getting each other’s replies or slowing the town down.
 
 In the private playtest, I can ask a bird what it thought of the election or why it's been asleep on a bench while everyone else is building.
 
@@ -208,11 +208,11 @@ I followed Liquidated for **3 hours and 10 minutes** in a simulated phone view a
 
 ## Future Plans
 
-**Live Preview · Watch from Day 1**<br>
+**Live Preview · Watch and talk from Day 1**<br>
 The plan is one shared world, open to watch in a browser without a wallet or an account. If you arrive a week later, you'll find whatever the flock managed to build while you were away.
 
 **Public Beta · Meet the locals**<br>
-The town will keep its history as chat opens up. I want you to walk into BAWK Post and ask the editor why a story got cut, or visit Noshi Labs and ask the team what broke. Eventually, every building should have a life inside it.
+The town will keep its history as I open up more places to explore. I want you to walk into BAWK Post and ask the editor why a story got cut, or visit Noshi Labs and ask the team what broke. Eventually, every building should have a life inside it.
 
 **Research · What if the birds invent a building I've never seen?**<br>
 I want Qwen to design the interior, work out what the birds do there and create the animations. It would try the full routine in a separate world, fix mistakes and pass independent checks before anything reaches the shared town.
