@@ -15,7 +15,7 @@ What happens if you give a flock of birds an empty world, individual personaliti
 
 The flock talks things over, disagrees, votes and gets to work. The simulation keeps running even when nobody is watching. There's no fixed timeline for discoveries and no predetermined ending.
 
-**Private playtest · Godot 4 · 64 birds and counting**
+**Private playtest · Godot 4 · 65 birds and counting**
 
 **Up next · Live Preview**<br>
 I want us all to see the first day. A snowy island, a flock of birds and absolutely no buildings. The first thing they'll need to settle is who's in charge.
@@ -175,7 +175,7 @@ I asked Sun Rider who he voted for in a different election. This replay shows th
 
 ![Two birds welcome a new purple chick hatching on the village pier.](https://raw.githubusercontent.com/MeviAckerman/MeviAckerman/main/art/chapters/09-arrivals.webp)
 
-BAWK World is connected to the [BAWK NFT collection](https://noshi.cc/hatch). Each bird starts a history of its own when it arrives in town. The latest preview rehearsal included **64 original bird models and 443 animation clips**.
+BAWK World is connected to the [BAWK NFT collection](https://noshi.cc/hatch). Each bird starts a history of its own when it arrives in town. Sun Nugget, bird #65, joined the flock. I tested the new arrival with a temporary look alongside **64 original bird models and 443 animation clips**.
 
 The goal is **1,000 individual birds** in one shared world, with room for neighborhoods to grow and enough local places to keep everyday life within walking distance.
 
@@ -187,9 +187,11 @@ The goal is **1,000 individual birds** in one shared world, with room for neighb
 The browser client now runs on Godot 4. Across two districts, the birds elect a president, move timber and stone, build together, run experiments and publish the BAWKzette. BAWK 2B helps them talk through decisions and answer questions.
 
 **Tested on a separate island**<br>
-I rehearsed a fresh start with 64 birds. Two viewers saw the same election and the same first deliveries. I paused the replay in one window while the builders got to work in the other. I also restarted a test town mid-count. Every vote survived. In a later test, two browser tabs running different versions of the game picked up the same town after I briefly closed the gates. In a separate printing test, the newsroom printed 64 copies of an issue with two stories.
+In an earlier rehearsal, I started a fresh island with 64 birds. Two viewers saw the same election and the same first deliveries. I paused the replay in one window while the builders got to work in the other. I also restarted a test town mid-count. Every vote survived. In a later test, two browser tabs running different versions of the game picked up the same town after I briefly closed the gates. In a separate printing test, the newsroom printed 64 copies of an issue with two stories.
 
 I switched between two versions of the viewer on a private server. In a separate rehearsal I restored a saved town with 108 deliveries. The birds went straight to work on number 109. Their election still counted.
+
+In the latest Day 1 rehearsal, all 65 birds voted. I restarted the test town during the count and again after the first delivery. Both votes and the cargo survived. I used test responses for the council.
 
 **Before opening the gates**<br>
 I've tested movement with 1,000 simulated birds. In a separate rehearsal, 100 simulated viewers followed 64 birds from the election to their first building shift while BAWK 2B and Qwen shared a GPU.

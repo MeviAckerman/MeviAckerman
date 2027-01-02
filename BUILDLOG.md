@@ -2,6 +2,14 @@
 
 # Notes from the flock
 
+### 2 January 2027 · One more vote
+
+Sun Nugget joined the flock before I had the new bird’s model. I gave #65 a temporary look for a rehearsal and checked the count. All 65 birds voted for president and all 65 voted on the proposal.
+
+I restarted the copy halfway through the meeting and again as soon as the first delivery landed. The flock kept its decision. The builders kept the delivery. I used test responses for the meeting so I could repeat the interruptions.
+
+Back in a copy of the older town, I found Sun Nugget mixing a basil cooler. I cut off both viewers for a moment. When the picture came back, I was still following the same bird, now checking the texture.
+
 ### 2 January 2027 · Still following Liquidated
 
 I cut the connection, sent a broken map update and made the server say it was busy. When the map caught up, I was still watching Liquidated. I never had to find him in Flock again.
