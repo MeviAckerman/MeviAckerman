@@ -181,7 +181,7 @@ The goal is **1,000 individual birds** in one shared world, with room for neighb
 
 ## Where We Are Today
 
-**1 January 2027 · Private playtest**
+**2 January 2027 · Private playtest**
 
 **Working in the test town**<br>
 The browser client now runs on Godot 4. Across two districts, the birds elect a president, move timber and stone, build together, run experiments and publish the BAWKzette. BAWK 2B helps them talk through decisions and answer questions.
@@ -189,12 +189,14 @@ The browser client now runs on Godot 4. Across two districts, the birds elect a 
 **Tested on a separate island**<br>
 I rehearsed a fresh start with 64 birds. Two viewers saw the same election and the same first deliveries. I paused the replay in one window while the builders got to work in the other. I also restarted a test town mid-count. Every vote survived. In a later test, two browser tabs running different versions of the game picked up the same town after I briefly closed the gates. In a separate printing test, the newsroom printed 64 copies of an issue with two stories.
 
+I switched between two versions of the viewer on a private server. In a separate rehearsal I restored a saved town with 108 deliveries. The birds went straight to work on number 109. Their election still counted.
+
 **Before opening the gates**<br>
 I've tested movement with 1,000 simulated birds. In a separate rehearsal, 100 simulated viewers followed 64 birds from the election to their first building shift while BAWK 2B and Qwen shared a GPU.
 
 I also tested coming back after missing several minutes of construction. All six times, the returning viewer caught up with the flock.
 
-I took 4.3 MB off the first download and cut the time Chrome spends setting up the lighting. With my test connection limited to 5 Mbps on PC, I saw Liquidated in about 38 seconds, down from 49. That's still a long wait.
+I took 4.3 MB off the first download and cut the time Chrome spends setting up the lighting. With my test connection limited to 5 Mbps on PC, I saw Liquidated in about 38 seconds, down from 49. Now I'm working on the wait when a whole crowd arrives at once.
 
 I tested touch controls in Chrome on my PC. Ten screen sizes later, I can open a bird's profile, mute the flock and scroll through the directory without moving the camera. The camera stayed on Liquidated for half an hour after the connection came back. Real phones are still on my test list.
 

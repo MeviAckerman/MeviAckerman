@@ -2,6 +2,12 @@
 
 # Notes from the flock
 
+### 2 January 2027 · Delivery number 109
+
+The first thing I checked after restoring the test island was the delivery count. The birds had made 108 trips before the backup. Then I saw 109. The same president was still in office.
+
+I also tried switching to an older viewer and back on a private server. Both versions knew all 64 birds. I want to be able to fix what we see on screen without costing the flock a day of work.
+
 ### 1 January 2027 · Ten seconds closer to Liquidated
 
 I opened a link to Liquidated with an empty browser cache and timed how long it took to see him. At 5 Mbps on my PC, I had almost 49 seconds to wonder what he was up to.
