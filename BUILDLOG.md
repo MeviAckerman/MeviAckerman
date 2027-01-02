@@ -2,6 +2,12 @@
 
 # Notes from the flock
 
+### 2 January 2027 · Finding Liquidated
+
+I typed “Liquidated” into Flock on a phone-sized screen. The search found him, but in landscape I could barely see the top of his row above the simulated keyboard.
+
+Now the search panel fits the space above the keyboard. When there’s very little room, the activity line gives way to the bird’s portrait and name. I could tap the result, turn the screen and clear an empty search in Places. I ran these checks in Chrome on my PC.
+
 ### 2 January 2027 · A place in line
 
 I sent 100 simulated visitors to the same bird at once. With the old entrance they kept trying to get in at the same time. In one run I counted 678 retries.
