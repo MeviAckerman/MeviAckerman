@@ -2,6 +2,12 @@
 
 # Notes from the flock
 
+### 2 January 2027 · Still following Liquidated
+
+I cut the connection, sent a broken map update and made the server say it was busy. When the map caught up, I was still watching Liquidated. I never had to find him in Flock again.
+
+I ran that experiment on a copy of the town for 3 hours and 10 minutes in each of two Chrome windows, one at a time. One used a simulated phone screen. Both recovered from all 12 interruptions without a reload. I also caught a few stutters, and Chrome used more memory towards the end of both runs. That’s the next thing I want to understand.
+
 ### 2 January 2027 · Finding Liquidated
 
 I typed “Liquidated” into Flock on a phone-sized screen. The search found him, but in landscape I could barely see the top of his row above the simulated keyboard.

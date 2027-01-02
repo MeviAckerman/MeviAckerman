@@ -198,7 +198,9 @@ I also tested coming back after missing several minutes of construction. All six
 
 I took 4.3 MB off the first download and cut the time Chrome spends setting up the lighting. With my test connection limited to 5 Mbps on PC, I saw Liquidated in about 38 seconds, down from 49. I also tried a waiting line for busy days. On the test page you can see how many viewers are ahead of you. The town loads automatically when it's your turn.
 
-I tested touch controls in Chrome on my PC. Ten screen sizes later, I can open a bird's profile, mute the flock and scroll through the directory without moving the camera. The camera stayed on Liquidated for half an hour after the connection came back. In a keyboard simulation, Flock and Places now keep the search results in view even in landscape. Real phones are still on my test list.
+I tested touch controls in Chrome on my PC. Ten screen sizes later, I can open a bird's profile, mute the flock and scroll through the directory without moving the camera. In a keyboard simulation, Flock and Places now keep the search results in view even in landscape. Real phones are still on my test list.
+
+I followed Liquidated for **3 hours and 10 minutes** in a simulated phone view and again on desktop. Across both tests, the camera stayed with him through 24 connection problems I caused on purpose. Chrome used more memory as the sessions went on. I’m looking into that before opening the gates.
 
 [Read the latest tests and stories from the flock →](https://github.com/MeviAckerman/MeviAckerman/blob/main/BUILDLOG.md)
 
